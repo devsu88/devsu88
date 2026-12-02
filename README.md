@@ -1,6 +1,6 @@
 # Salvatore Ucchino
 
-AI engineer building retrieval and LLM systems that make dense documents readable.
+AI Engineer focused on machine learning, LLMs, and intelligent agents. Building AI solutions that bridge research and real-world impact.
 I work end to end: data pipeline, retrieval layer, evaluation, and the interface people actually use.
 
 ## Selected work
