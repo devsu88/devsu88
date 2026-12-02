@@ -10,6 +10,7 @@ AI Engineer focused on machine learning, LLMs, and intelligent agents. Building 
 - **[farmaco-chiaro](https://github.com/devsu88/farmaco-chiaro)** — plain-language Italian medicine leaflets with a chatbot that cites the exact paragraph. [Live demo](https://farmaco-chiaro.vercel.app)
 
 ### Agents and RAG
+- **[smallcode](https://github.com/devsu88/smallcode)** — terminal coding agent in the style of opencode, running only local models through llama.cpp.
 - **[resume-agent](https://github.com/devsu88/resume-agent)** — answers questions about a resume and scores how well it matches a job offer, with a LangGraph pipeline and a judge review.
 - **[excel-analyst-agent](https://github.com/devsu88/excel-analyst-agent)** — multi-agent data analysis over Excel and CSV files from natural language.
 - **[MeetSynthAI](https://github.com/devsu88/MeetSynthAI)** — LangGraph agent that turns raw meeting transcripts into structured summaries.
