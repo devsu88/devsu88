@@ -5,6 +5,7 @@ AI Engineer focused on machine learning, LLMs, and intelligent agents. Building 
 ## Selected work
 
 ### AI products
+- **[pocket-rag](https://github.com/devsu88/pocket-rag)** — 100% offline multimodal semantic search and cited Q&A for Android photos, receipts (on-device ML Kit OCR), and PDF/TXT/Markdown documents. Runs EmbeddingGemma 2 and Gemma 4 E2B locally via LiteRT-LM with strict single-model RAM mutual exclusion for 8 GB devices, Matryoshka vectors (128d/256d/512d), and zero cloud upload.
 - **[nostromo](https://github.com/devsu88/nostromo)** — offline voice agent for Android: Gemma 4 E2B runs on the phone's GPU (LiteRT-LM) and turns spoken Italian or English commands, even several in one sentence, into a plan validated against a fixed catalog, then carried out through Android APIs and the Accessibility service. No internet permission, p50 ≈ 1.6 s, 58/61 on an on-device eval set. [APK](https://github.com/devsu88/nostromo/releases/latest)
 - **[smallcode](https://github.com/devsu88/smallcode)** — terminal coding agent in the style of opencode, running only local models through llama.cpp.
 - **[my-office](https://github.com/devsu88/my-office)** — local-first document assistant: answers over your PDFs and text files with page-level citations, running fully on your machine with llama.cpp (Qwen3.5-4B, hybrid keyword and vector search), measured against a small evaluation set.
